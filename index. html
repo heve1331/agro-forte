@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agroforte e Sustentável - Soja</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f1f8e9;
+      color: #2e4d25;
+    }
+
+    header {
+      background: linear-gradient(90deg, #2e7d32, #66bb6a);
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    header h1 {
+      font-size: 40px;
+      margin: 0;
+    }
+
+    header p {
+      font-size: 20px;
+    }
+
+    nav {
+      background-color: #1b5e20;
+      text-align: center;
+      padding: 12px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 15px;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 30px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .card {
+      background-color: white;
+      padding: 25px;
+      margin: 20px 0;
+      border-radius: 15px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+    }
+
+    .card h2 {
+      color: #2e7d32;
+    }
+
+    .soja-img {
+      width: 100%;
+      border-radius: 15px;
+      margin-top: 15px;
+    }
+
+    ul {
+      line-height: 1.8;
+    }
+
+    footer {
+      background-color: #1b5e20;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Agroforte e Sustentável</h1>
+    <p>O futuro do campo passa pela produção consciente da soja</p>
+  </header>
+
+  <nav>
+    <a href="#soja">Soja</a>
+    <a href="#sustentabilidade">Sustentabilidade</a>
+    <a href="#importancia">Importância</a>
+  </nav>
+
+  <section id="soja">
+    <div class="card">
+      <h2>A força da soja no agro</h2>
+      <p>
+        A soja é uma das culturas mais importantes do agronegócio brasileiro.
+        Ela movimenta a economia, gera empregos e está presente na alimentação
+        humana, animal e também na produção de biocombustíveis.
+      </p>
+    </div>
+  </section>
+
+  <section id="sustentabilidade">
+    <div class="card">
+      <h2>Produzir com responsabilidade</h2>
+      <p>
+        Um agro forte também precisa ser sustentável. Isso significa cuidar do solo,
+        preservar a água, respeitar a natureza e usar tecnologias que ajudam a produzir
+        mais sem destruir o meio ambiente.
+      </p>
+
+      <ul>
+        <li>Uso consciente da água;</li>
+        <li>Proteção do solo contra erosão;</li>
+        <li>Rotação de culturas;</li>
+        <li>Uso de tecnologia no campo;</li>
+        <li>Preservação das áreas verdes.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="importancia">
+    <div class="card">
+      <h2>Soja: alimento, renda e futuro</h2>
+      <p>
+        A produção de soja fortalece o campo e contribui para o desenvolvimento
+        das cidades. Quando o produtor rural trabalha com consciência ambiental,
+        todos ganham: a natureza, a economia e a sociedade.
+      </p>
+    </div>
+  </section>
+
+  <footer>
+    <p>Projeto Agrinho 2026 | Tema: Agroforte e Sustentável - Soja</p>
+  </footer>
+
+</body>
+</html>
